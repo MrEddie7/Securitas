@@ -6,34 +6,48 @@
   <title>Baixar App Securitas</title>
   <style>
     *{margin:0;padding:0;box-sizing:border-box}
-    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(135deg,#0f1026 0%,#1a1d35 100%);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(135deg,#0b0e14 0%,#101826 60%,#132238 100%);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
     .card{background:rgba(255,255,255,.05);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:40px 30px;max-width:400px;width:100%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.5)}
-    .logo{width:60px;height:60px;background:linear-gradient(135deg,#4f9bff 0%,#2563eb 100%);border-radius:14px;margin:0 auto 20px;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:700;color:white}
+    .logo{height:70px;width:auto;margin:0 auto 18px;display:block;filter:drop-shadow(0 6px 18px rgba(85,168,245,.45))}
     h1{color:#fff;font-size:24px;margin-bottom:8px;font-weight:600}
-    .subtitle{color:rgba(255,255,255,.6);font-size:14px;margin-bottom:30px}
-    .qr{background:#fff;padding:16px;border-radius:12px;display:inline-block;margin-bottom:24px;box-shadow:0 8px 24px rgba(79,155,255,.3)}
-    .qr img{display:block;width:auto;height:auto;max-width:100%;image-rendering:pixelated}
-    .btn{display:inline-block;background:linear-gradient(135deg,#4f9bff 0%,#2563eb 100%);color:#fff;text-decoration:none;padding:14px 32px;border-radius:10px;font-weight:600;font-size:15px;transition:transform .2s,box-shadow .2s;box-shadow:0 4px 16px rgba(37,99,235,.4)}
+    .subtitle{color:rgba(255,255,255,.6);font-size:14px;margin-bottom:18px}
+    .qr{background:#fff;padding:14px;border-radius:14px;display:inline-block;margin-bottom:20px;box-shadow:0 8px 24px rgba(79,155,255,.3)}
+    .qr img{display:block;width:248px;max-width:62vw;height:auto}
+    .hint{color:#fff;font-size:14px;font-weight:600;margin-bottom:4px}
+    .hint small{display:block;font-weight:400;color:rgba(255,255,255,.55);font-size:12px;margin-top:6px}
+    .btn{display:inline-block;background:linear-gradient(135deg,#55a8f5 0%,#2563eb 100%);color:#fff;text-decoration:none;padding:14px 32px;border-radius:10px;font-weight:600;font-size:15px;margin-top:18px;transition:transform .2s,box-shadow .2s;box-shadow:0 4px 16px rgba(37,99,235,.4)}
     .btn:hover{transform:translateY(-2px);box-shadow:0 6px 24px rgba(37,99,235,.5)}
-    .info{color:rgba(255,255,255,.5);font-size:12px;margin-top:24px;line-height:1.6}
-    .version{display:inline-block;background:rgba(255,255,255,.1);padding:4px 10px;border-radius:6px;font-size:11px;color:rgba(255,255,255,.7);margin-bottom:16px}
+    .meta{display:inline-flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:6px}
+    .pill{background:rgba(255,255,255,.1);padding:4px 10px;border-radius:999px;font-size:11px;color:rgba(255,255,255,.75)}
+    .info{color:rgba(255,255,255,.5);font-size:12px;margin-top:22px;line-height:1.7}
+    .info strong{color:rgba(255,255,255,.8);font-weight:600}
   </style>
 </head>
 <body>
   <div class="card">
-    <div class="logo">S</div>
+    <img src="logo-shield.png" alt="Logo Securitas" class="logo">
     <h1>Securitas App</h1>
-    <p class="subtitle">Rastreamento Veicular</p>
-    <div class="version">Versão Debug</div>
-    <div class="qr">
-      <img src="qr.png" alt="QR Code para download">
+    <p class="subtitle">Rastreamento e Segurança Veicular</p>
+    <div class="meta">
+      <span class="pill">v1.0 (debug)</span>
+      <span class="pill">25 MB</span>
+      <span class="pill">Android 8+</span>
     </div>
+
+    <div class="qr">
+      <img src="qr.png" alt="QR Code que baixa o APK do Securitas" width="248" height="248">
+    </div>
+    <p class="hint">
+      Escaneie com a câmera do celular
+      <small>o APK começa a baixar direto — não precisa digitar link</small>
+    </p>
+
     <br>
     <a href="securitas-app-debug.apk" class="btn" download>Baixar APK Direto</a>
+
     <p class="info">
-      Escaneie o QR Code com seu celular<br>
-      ou clique no botão acima para baixar<br><br>
-      <strong>Instalação:</strong> Permitir instalação de fontes desconhecidas
+      <strong>Instalação:</strong> ao abrir o arquivo, permita<br>
+      "instalar apps desconhecidos" para o navegador/arquivos.
     </p>
   </div>
 </body>

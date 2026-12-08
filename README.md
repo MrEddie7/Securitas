@@ -112,6 +112,11 @@ publica a página:
 ./download-site/deploy.sh
 ```
 
+O QR de instalação ([`download-site/qr.png`](download-site/qr.png)) aponta direto para o
+APK — escanear já baixa o arquivo — e o cartaz pronto para imprimir/apresentar é
+[`download-site/qr-instalacao.png`](download-site/qr-instalacao.png). Para regerar
+depois de mudar a URL ou o nome do APK: `python3 download-site/gerar-qr.py`.
+
 ## Rotas principais da API
 
 - Públicas: `GET /health`, `GET /api`, `GET /v1/auth/config`.
